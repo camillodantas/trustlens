@@ -1,0 +1,78 @@
+{
+ "name": "TrustLens — 真偽チェッカー",
+ "short_name": "TrustLens",
+ "description": "ニュースや情報を公的機関の公式情報源と照合し、根拠を表示します。最初のパイロットはサンパウロ市の行政サービスです。",
+ "lang": "ja",
+ "start_url": "/ja/",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0c1011",
+ "theme_color": "#0c1011",
+ "categories": [
+  "utilities",
+  "news",
+  "productivity"
+ ],
+ "icons": [
+  {
+   "src": "/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icons/maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "情報を確認",
+   "short_name": "確認",
+   "url": "/ja/",
+   "icons": [
+    {
+     "src": "/icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Check a claim",
+   "short_name": "Check",
+   "url": "/",
+   "icons": [
+    {
+     "src": "/icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Verificar notícia",
+   "short_name": "Verificar",
+   "url": "/pt/",
+   "icons": [
+    {
+     "src": "/icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

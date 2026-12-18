@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TrustLens — Authenticity checker against official sources</title><meta name="description" content="Paste news or a claim and check its authenticity against official bodies. São Paulo city services are the first pilot base.">
+<meta name="theme-color" content="#0c1011">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="TrustLens">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="en" href="https://trustlens.camillodantas.com/"><link rel="alternate" hreflang="ja" href="https://trustlens.camillodantas.com/ja/"><link rel="alternate" hreflang="pt-BR" href="https://trustlens.camillodantas.com/pt/"><link rel="alternate" hreflang="x-default" href="https://trustlens.camillodantas.com/">
+<link rel="stylesheet" href="app.css"></head><body>
+<div id="splash" aria-hidden="true"><div><div class="slogo">Trust<span>Lens</span></div><p>Authenticity checker</p></div></div>
+<div id="onboard" role="dialog" aria-modal="true" aria-label="TrustLens" hidden>
+ <button class="ob-skip" id="ob-skip">Skip</button>
+ <div class="ob-track" id="ob-track">
+  <section class="ob-slide"><div class="ob-art">⌕</div><h2>In a disaster, disinformation can divert rescue</h2><p>After the 2024 Noto earthquake, 104 of 1,091 rescue-request posts in 24 hours were estimated disinformation. Young people share in seconds, older people trust fluent AI, and foreigners may miss official guidance in their language.</p></section>
+  <section class="ob-slide"><div class="ob-art">▤</div><h2>An authenticity checker against official bodies</h2><p>TrustLens confronts each claim with the responsible official source — provenance and evidence, never a promise of absolute truth.</p></section>
+  <section class="ob-slide"><div class="ob-art">✓</div><h2>Resilient, sustainable cities need trusted information</h2><p>Built for SusHi Tech Tokyo: working pilot with real official-source bases for Brazil, the United States and Japan. Exact excerpt, link and date — or an honest “not enough evidence”.</p></section>
+ </div>
+ <div class="ob-dots" id="ob-dots"><span class="on"></span><span></span><span></span></div>
+ <button class="ob-next" id="ob-next">Continue</button>
+</div>
+<div class="app">
+<header class="bar"><button type="button" class="home-btn" id="home" aria-label="TrustLens — home"><span class="logo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="#00cfff" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#00cfff" stroke-width="2.4" stroke-linecap="round"/><path d="m8 10.6 1.8 1.8L13.4 8.8" stroke="#3ddc97" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="brand">TrustLens<small>Authenticity checker</small></span></button><nav class="langs" aria-label="Language / 言語 / Idioma"><span class="lang on" aria-current="true" lang="en">EN</span><a class="lang" href="ja/" hreflang="ja" lang="ja">日本語</a><a class="lang" href="pt/" hreflang="pt" lang="pt">PT</a></nav></header>
+<div id="offline-bar" role="status" hidden>⚠ You're offline — saved records only. Check the consultation date; new evidence needs a connection.</div>
+
+<main class="view on" id="view-check">
+<section class="hero"><p class="eyebrow">AUTHENTICITY CHECKER</p><h1>Check news and information against official sources</h1><p>Paste news or information you heard. We check it against official bodies and show the evidence.</p></section>
+<section class="checker" aria-label="Check information">
+<label for="q">Paste the news or claim</label>
+<p class="field-help" id="q-help">For example: a deadline, required document, or public service phone number.</p>
+<textarea id="q" enterkeyhint="go" rows="2" aria-describedby="q-help q-scope" placeholder="Type or paste it here"></textarea>
+<div class="field-actions"><button type="button" class="chip-btn" id="paste">⧉ Paste text</button><button type="button" class="chip-btn" id="clear" hidden>✕ Clear</button></div>
+<button class="go" id="go">Check information</button>
+<p class="scope" id="q-scope"><strong>U.S. pilot base:</strong> 6 real records from official .gov sources (Ready.gov, NWS, SSA, USAGov). The official base follows the language: English → United States. A link alone is not checked.</p>
+</section>
+<div class="examples-head"><h2>Try one tap</h2><p>Fills and checks</p></div>
+<div class="examples" id="examples">
+<button class="ex" data-q="Just six inches of moving flood water can knock you down"><span class="num">1</span><span class="q">Can six inches of flood water knock you down?</span><span class="arrow" aria-hidden="true">›</span></button>
+<button class="ex" data-q="For people born in 1960 or later, the full Social Security retirement age is 67"><span class="num">2</span><span class="q">Is full retirement age 67 if born in 1960 or later?</span><span class="arrow" aria-hidden="true">›</span></button>
+<button class="ex" data-q="You can apply for a new adult passport online"><span class="num">3</span><span class="q">Can you apply for a new adult passport online?</span><span class="arrow" aria-hidden="true">›</span></button>
+</div>
+<div class="examples-head"><h2>Recent checks</h2><button class="link-btn" id="hist-clear" hidden>Clear</button></div>
+<div id="history"></div>
+</main>
+
+<main class="view" id="view-result">
+<button class="back" id="back">‹ Back</button>
+<p class="eyebrow">RESULT</p>
+<div class="claim-card"><p class="lbl">You checked</p><p id="result-claim"></p></div>
+<div id="result" aria-live="polite"></div>
+<div class="result-actions"><button class="btn primary" id="again">Check another claim</button><button class="btn ghost" id="share">Share result</button></div>
+</main>
+
+<main class="view" id="view-records">
+<h2 class="h2">Verified records</h2><p class="h2sub">Every record links to its primary official source.</p>
+<div class="rec-search"><label class="sr-only" for="rec-search">Search records</label><span class="rec-search-ic" aria-hidden="true">⌕</span><input id="rec-search" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" placeholder="Search service, document, deadline…" aria-describedby="rec-count"><button type="button" id="rec-search-clear" aria-label="Clear search" hidden>✕</button></div><p class="rec-count" id="rec-count" role="status" aria-live="polite"></p><div class="filters" role="group" aria-label="Filter by category"><button class="fchip on" aria-pressed="true" data-cat="">All</button><button class="fchip" aria-pressed="false" data-cat="Documents & requirements">Documents</button><button class="fchip" aria-pressed="false" data-cat="Deadlines">Deadlines</button><button class="fchip" aria-pressed="false" data-cat="Channels">Channels</button></div>
+<div id="records"></div>
+</main>
+
+<main class="view" id="view-how">
+<h2 class="h2">About</h2><p class="h2sub"></p>
+<figure class="intro-video"><video controls preload="metadata" playsinline poster="video/trustlens-intro-en.jpg" src="video/trustlens-intro-en.mp4" aria-label="TrustLens presentation video"><track kind="captions" srclang="en" label="English" src="video/trustlens-intro-en.vtt"></video><figcaption>36-second presentation — narration and captions. Pilot limits below; AI assists, never judges truth.</figcaption></figure>
+<div class="step"><div class="n">1</div><div><h3>Paste the claim</h3><p>News or information you heard, read, or an AI told you.</p></div></div>
+<div class="step"><div class="n">2</div><div><h3>We confront the official source</h3><p>Numbers, negation and conditions are extracted and checked against human-reviewed records from primary official pages.</p></div></div>
+<div class="step"><div class="n">3</div><div><h3>You see the evidence</h3><p>Exact excerpt, official link, consultation date — or an honest "not enough evidence". Unknown is not false.</p></div></div>
+<h2 class="h2">Reading the result</h2><div class="note legend">
+<div class="row"><span class="ic" style="color:var(--green)">✓</span><p><b>Supported</b> — the official source confirms it.</p></div>
+<div class="row"><span class="ic" style="color:var(--amber)">⚠</span><p><b>Conflicting</b> — two cases: <b>official sources disagree</b> with each other (we show both, never pick a winner), or the claim is <b>contradicted by the official source</b> (it says the opposite of the verified record).</p></div>
+<div class="row"><span class="ic" style="color:var(--slate)">?</span><p><b>Inconclusive</b> — no matching evidence. That does not mean the claim is false.</p></div>
+<div class="row"><span class="ic" style="color:var(--gray)">◎</span><p><b>Out of scope</b> — outside this language's pilot base (English checks the United States base). Change the language above to check against another country's official base.</p></div></div>
+<div class="note"><b>Why disasters make this urgent.</b> Japan’s MIC, citing NICT analysis of the 2024 Noto earthquake, reports 1,091 rescue-request posts in the first 24 hours: 254 contradicted and 104 estimated disinformation. False locations, donations and guidance can pull responders and donations away from real victims, while older residents and foreign-language speakers struggle to find the responsible official source. A resilient city needs a fast, public way to confront a claim with that source — before sharing or acting. <a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/eng/WP2024/pdf/01-chap2_sec2.pdf" target="_blank" rel="noopener">MIC 2024 White Paper ↗</a></div>
+<div class="note"><b>Honest method.</b> Authenticity checker against official bodies. Working pilot: deterministic analyzer over real official-source bases — Brazil (13 São Paulo records), United States (6 .gov records) and Japan (6 Tokyo/Shinjuku records), consulted 2026-12-18. No LLM judges truth. A pasted URL is reference only and is never fetched. Pre-revenue pilot by Success Makers — existing engine: <a href="https://checker.camillodantas.com">checker.camillodantas.com</a> · <a href="records.json">Open data (JSON)</a></div>
+<div class="note"><b>Embedded AI, honestly scoped.</b> Embedded Groq AI (server-side key, never in this site) helps extract the main claim, detect EN/PT/JA, translate key terms and explain evidence in plain words. Your pasted text is sent to Groq only for that assistive step; history and drafts stay on this device. A light on-device layer is the fallback. The verdict itself stays deterministic over official sources: AI never judges truth. Roadmap: embedding search over larger official bases, full claim translation, and claim extraction from screenshots — always assistive, never the judge.</div>
+<div class="note"><b>Install as an app.</b> <span id="install-help"></span> <button class="btn ghost" id="replay-intro"></button></div>
+</main>
+
+
+
+<main class="view" id="view-detail">
+<button class="back" id="detail-back">‹ Records</button>
+<div id="detail"></div>
+</main>
+<footer>TrustLens — Success Makers, São Paulo, Brazil.<br>Trust must be verifiable.<br><a class="footer-link" href="https://camillodantas.com" target="_blank" rel="noopener">Camillo Dantas</a> · <a class="footer-link" href="https://www.linkedin.com/in/camillodantas" target="_blank" rel="noopener" aria-label="Camillo Dantas on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>LinkedIn</a></footer>
+</div>
+
+<div id="sheet-backdrop" hidden></div>
+<div id="share-sheet" role="dialog" aria-modal="true" aria-label="Share result" hidden>
+ <div class="sheet-grab" aria-hidden="true"></div>
+ <h3>Share result</h3><p id="share-preview"></p>
+ <button class="sheet-opt" id="share-copy">⧉ Copy text</button>
+ <a class="sheet-opt" id="share-wa" target="_blank" rel="noopener">◉ WhatsApp</a>
+ <a class="sheet-opt" id="share-mail">✉ Email</a>
+ <button class="sheet-opt ghost" id="share-close">Close</button>
+</div>
+<nav class="nav" aria-label="TrustLens"><button data-view="check" class="on" aria-current="page"><span class="ic" aria-hidden="true">⌕</span>Verify</button><button data-view="records" class=""><span class="ic" aria-hidden="true">▤</span>Records</button><button data-view="how" class=""><span class="ic" aria-hidden="true">?</span>About</button></nav>
+<script>window.TL_LANG="en";window.TL_BASE="";</script>
+<script src="analyzer.js"></script><script src="ai-assist.js"></script>
+<script src="app.js"></script>
+<script>
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+addEventListener('load',()=>setTimeout(()=>document.getElementById('splash')?.classList.add('hide'),450));
+if(!navigator.onLine)document.querySelector('.scope')?.insertAdjacentHTML('beforeend',' <strong>Offline: cached records, check consultation date.</strong>');
+</script>
+</body></html>

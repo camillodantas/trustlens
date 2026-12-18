@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TrustLens — Verificador de autenticidade</title><meta name="description" content="Cole uma notícia ou informação e confira a autenticidade contra órgãos oficiais. Serviços municipais de São Paulo são a primeira base do piloto.">
+<meta name="theme-color" content="#0c1011">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="TrustLens">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="en" href="https://trustlens.camillodantas.com/"><link rel="alternate" hreflang="ja" href="https://trustlens.camillodantas.com/ja/"><link rel="alternate" hreflang="pt-BR" href="https://trustlens.camillodantas.com/pt/"><link rel="alternate" hreflang="x-default" href="https://trustlens.camillodantas.com/">
+<link rel="stylesheet" href="../app.css"></head><body>
+<div id="splash" aria-hidden="true"><div><div class="slogo">Trust<span>Lens</span></div><p>Verificador de autenticidade</p></div></div>
+<div id="onboard" role="dialog" aria-modal="true" aria-label="TrustLens" hidden>
+ <button class="ob-skip" id="ob-skip">Pular</button>
+ <div class="ob-track" id="ob-track">
+  <section class="ob-slide"><div class="ob-art">⌕</div><h2>Num desastre, desinformação desvia o resgate</h2><p>Após o terremoto de Noto em 2024, 104 de 1.091 pedidos de resgate em 24 horas foram estimados como desinformação. Jovens compartilham em segundos, idosos confiam na IA fluente e estrangeiros podem não achar a orientação oficial no seu idioma.</p></section>
+  <section class="ob-slide"><div class="ob-art">▤</div><h2>Verificador de autenticidade contra órgãos oficiais</h2><p>O TrustLens confronta cada informação com a fonte oficial responsável — procedência e evidência, nunca promessa de verdade absoluta.</p></section>
+  <section class="ob-slide"><div class="ob-art">✓</div><h2>Cidade sustentável e resiliente precisa de informação confiável</h2><p>Feito para o SusHi Tech Tokyo: piloto funcional com bases reais de fontes oficiais do Brasil, dos Estados Unidos e do Japão. Trecho exato, link e data — ou um honesto “evidência insuficiente”.</p></section>
+ </div>
+ <div class="ob-dots" id="ob-dots"><span class="on"></span><span></span><span></span></div>
+ <button class="ob-next" id="ob-next">Continuar</button>
+</div>
+<div class="app">
+<header class="bar"><button type="button" class="home-btn" id="home" aria-label="TrustLens — início"><span class="logo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="#00cfff" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#00cfff" stroke-width="2.4" stroke-linecap="round"/><path d="m8 10.6 1.8 1.8L13.4 8.8" stroke="#3ddc97" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="brand">TrustLens<small>Autenticidade verificável</small></span></button><nav class="langs" aria-label="Language / 言語 / Idioma"><a class="lang" href="../" hreflang="en" lang="en">EN</a><a class="lang" href="../ja/" hreflang="ja" lang="ja">日本語</a><span class="lang on" aria-current="true" lang="pt">PT</span></nav></header>
+<div id="offline-bar" role="status" hidden>⚠ Você está offline — só registros salvos. Confira a data da consulta; evidência nova precisa de conexão.</div>
+
+<main class="view on" id="view-check">
+<section class="hero"><p class="eyebrow">VERIFICADOR DE AUTENTICIDADE</p><h1>Verifique notícias e informações em fontes oficiais</h1><p>Cole uma notícia ou informação. A gente confere contra órgãos oficiais e mostra a evidência.</p></section>
+<section class="checker" aria-label="Conferir informação">
+<label for="q">Cole a notícia ou informação</label>
+<p class="field-help" id="q-help">Exemplo: prazo, documento ou telefone de um serviço público.</p>
+<textarea id="q" enterkeyhint="go" rows="2" aria-describedby="q-help q-scope" placeholder="Escreva ou cole aqui"></textarea>
+<div class="field-actions"><button type="button" class="chip-btn" id="paste">⧉ Colar texto</button><button type="button" class="chip-btn" id="clear" hidden>✕ Limpar</button></div>
+<button class="go" id="go">Conferir informação</button>
+<p class="scope" id="q-scope"><strong>Base Brasil:</strong> 13 registros reais de serviços municipais de São Paulo (Portal SP156). A base oficial acompanha o idioma: português → Brasil. Um link sozinho não é conferido.</p>
+</section>
+<div class="examples-head"><h2>Teste com um toque</h2><p>Preenche e confere</p></div>
+<div class="examples" id="examples">
+<button class="ex" data-q="O 0800-011-0156 funciona de celular fora de São Paulo?"><span class="num">1</span><span class="q">O 0800 do SP156 funciona de celular?</span><span class="arrow" aria-hidden="true">›</span></button>
+<button class="ex" data-q="O prazo máximo do Leve Leite é 75 dias"><span class="num">2</span><span class="q">O prazo do Leve Leite é 75 dias?</span><span class="arrow" aria-hidden="true">›</span></button>
+<button class="ex" data-q="Idosos têm 50% de desconto no IPTU municipal"><span class="num">3</span><span class="q">Idoso tem 50% de desconto no IPTU?</span><span class="arrow" aria-hidden="true">›</span></button>
+</div>
+<div class="examples-head"><h2>Verificações recentes</h2><button class="link-btn" id="hist-clear" hidden>Limpar</button></div>
+<div id="history"></div>
+</main>
+
+<main class="view" id="view-result">
+<button class="back" id="back">‹ Voltar</button>
+<p class="eyebrow">RESULTADO</p>
+<div class="claim-card"><p class="lbl">Você conferiu</p><p id="result-claim"></p></div>
+<div id="result" aria-live="polite"></div>
+<div class="result-actions"><button class="btn primary" id="again">Conferir outra informação</button><button class="btn ghost" id="share">Compartilhar resultado</button></div>
+</main>
+
+<main class="view" id="view-records">
+<h2 class="h2">Registros verificados</h2><p class="h2sub">Cada registro leva à fonte oficial primária.</p>
+<div class="rec-search"><label class="sr-only" for="rec-search">Buscar nos registros</label><span class="rec-search-ic" aria-hidden="true">⌕</span><input id="rec-search" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" placeholder="Buscar serviço, documento, prazo…" aria-describedby="rec-count"><button type="button" id="rec-search-clear" aria-label="Limpar busca" hidden>✕</button></div><p class="rec-count" id="rec-count" role="status" aria-live="polite"></p><div class="filters" role="group" aria-label="Filtrar por categoria"><button class="fchip on" aria-pressed="true" data-cat="">Todos</button><button class="fchip" aria-pressed="false" data-cat="Documents & requirements">Documentos</button><button class="fchip" aria-pressed="false" data-cat="Deadlines">Prazos</button><button class="fchip" aria-pressed="false" data-cat="Channels">Canais</button></div>
+<div id="records"></div>
+</main>
+
+<main class="view" id="view-how">
+<h2 class="h2">Sobre</h2><p class="h2sub"></p>
+<figure class="intro-video"><video controls preload="metadata" playsinline poster="../video/trustlens-intro-pt.jpg" src="../video/trustlens-intro-pt.mp4" aria-label="Vídeo de apresentação do TrustLens"><track kind="captions" srclang="pt-BR" label="Português" src="../video/trustlens-intro-pt.vtt"></video><figcaption>Apresentação de 38 segundos — locução e legenda. Limites do piloto abaixo; IA ajuda, nunca julga a verdade.</figcaption></figure>
+<div class="step"><div class="n">1</div><div><h3>Cole a afirmação</h3><p>Notícia ou informação que você ouviu, leu ou uma IA te contou.</p></div></div>
+<div class="step"><div class="n">2</div><div><h3>A gente confronta a fonte oficial</h3><p>Números, negação e condições são extraídos e conferidos contra registros revisados por humano, de páginas oficiais primárias.</p></div></div>
+<div class="step"><div class="n">3</div><div><h3>Você vê a evidência</h3><p>Trecho exato, link oficial, data da consulta — ou um honesto "evidência insuficiente". Não saber não é ser falso.</p></div></div>
+<h2 class="h2">Como ler o resultado</h2><div class="note legend">
+<div class="row"><span class="ic" style="color:var(--green)">✓</span><p><b>Sustentada</b> — a fonte oficial confirma.</p></div>
+<div class="row"><span class="ic" style="color:var(--amber)">⚠</span><p><b>Conflitante</b> — duas situações: <b>fontes oficiais divergem</b> entre si (mostramos as duas, nunca escolhemos vencedora) ou a afirmação é <b>contradita pela fonte oficial</b> (diz o contrário do registro verificado).</p></div>
+<div class="row"><span class="ic" style="color:var(--slate)">?</span><p><b>Inconclusiva</b> — sem evidência correspondente. Isso não quer dizer que é falso.</p></div>
+<div class="row"><span class="ic" style="color:var(--gray)">◎</span><p><b>Fora de escopo</b> — fora da base do piloto deste idioma (português confere a base Brasil). Troque o idioma acima para conferir na base oficial de outro país.</p></div></div>
+<div class="note"><b>Por que desastre torna isso urgente.</b> O MIC do Japão, citando análise do NICT sobre o terremoto de Noto em 2024, registra 1.091 pedidos de resgate nas primeiras 24 horas: 254 contraditos e 104 estimados como desinformação. Locais, doações e orientações falsas podem desviar socorristas e ajuda de vítimas reais, enquanto idosos e quem fala outro idioma têm dificuldade de achar o órgão oficial responsável. Uma cidade resiliente precisa de um caminho público e rápido para confrontar a informação com essa fonte — antes de compartilhar ou agir. <a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/eng/WP2024/pdf/01-chap2_sec2.pdf" target="_blank" rel="noopener">Livro Branco MIC 2024 ↗</a></div>
+<div class="note"><b>Método honesto.</b> Verificador de autenticidade contra órgãos oficiais. Piloto funcional: analisador determinístico sobre bases reais de fontes oficiais — Brasil (13 registros de São Paulo), Estados Unidos (6 registros .gov) e Japão (6 registros de Tóquio/Shinjuku), consultados em 18/12/2026. Nenhuma IA julga a verdade. Link colado é só referência e nunca é buscado. Piloto pré-receita da Success Makers — motor existente: <a href="https://checker.camillodantas.com">checker.camillodantas.com</a> · <a href="../records.json">Dados abertos (JSON)</a></div>
+<div class="note"><b>IA embarcada, com escopo honesto.</b> A IA Groq embarcada (chave no servidor, nunca neste site) ajuda a extrair a afirmação principal, detectar EN/PT/JA, traduzir termos-chave e explicar a evidência em palavras simples. O texto colado é enviado à Groq só para essa etapa assistiva; histórico e rascunho ficam neste aparelho. A camada leve no aparelho é o fallback. O veredito continua determinístico sobre fontes oficiais: IA nunca julga a verdade. Roadmap: busca por embeddings em bases oficiais maiores, tradução completa da afirmação e extração de afirmação de capturas de tela — sempre assistiva, nunca juíza.</div>
+<div class="note"><b>Instalar como aplicativo.</b> <span id="install-help"></span> <button class="btn ghost" id="replay-intro"></button></div>
+</main>
+
+
+
+<main class="view" id="view-detail">
+<button class="back" id="detail-back">‹ Registros</button>
+<div id="detail"></div>
+</main>
+<footer>TrustLens — Success Makers, São Paulo, Brasil.<br>Confiança tem que ser verificável.<br><a class="footer-link" href="https://camillodantas.com" target="_blank" rel="noopener">Camillo Dantas</a> · <a class="footer-link" href="https://www.linkedin.com/in/camillodantas" target="_blank" rel="noopener" aria-label="Camillo Dantas on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>LinkedIn</a></footer>
+</div>
+
+<div id="sheet-backdrop" hidden></div>
+<div id="share-sheet" role="dialog" aria-modal="true" aria-label="Compartilhar resultado" hidden>
+ <div class="sheet-grab" aria-hidden="true"></div>
+ <h3>Compartilhar resultado</h3><p id="share-preview"></p>
+ <button class="sheet-opt" id="share-copy">⧉ Copiar texto</button>
+ <a class="sheet-opt" id="share-wa" target="_blank" rel="noopener">◉ WhatsApp</a>
+ <a class="sheet-opt" id="share-mail">✉ E-mail</a>
+ <button class="sheet-opt ghost" id="share-close">Fechar</button>
+</div>
+<nav class="nav" aria-label="TrustLens"><button data-view="check" class="on" aria-current="page"><span class="ic" aria-hidden="true">⌕</span>Verificar</button><button data-view="records" class=""><span class="ic" aria-hidden="true">▤</span>Registros</button><button data-view="how" class=""><span class="ic" aria-hidden="true">?</span>Sobre</button></nav>
+<script>window.TL_LANG="pt";window.TL_BASE="../";</script>
+<script src="../analyzer.js"></script><script src="../ai-assist.js"></script>
+<script src="../app.js"></script>
+<script>
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('../sw.js').catch(()=>{}));
+addEventListener('load',()=>setTimeout(()=>document.getElementById('splash')?.classList.add('hide'),450));
+if(!navigator.onLine)document.querySelector('.scope')?.insertAdjacentHTML('beforeend',' <strong>Offline: cached records, check consultation date.</strong>');
+</script>
+</body></html>

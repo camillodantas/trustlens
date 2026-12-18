@@ -1,0 +1,1847 @@
+{
+  "product": "TrustLens pilot — BR / US / JP official-source bases",
+  "version": 1,
+  "generated_on": "2026-12-18",
+  "method": "Deterministic hybrid analyzer over human-curated base, no LLM. Each claim checked against primary official source; exact excerpt preserved; states Supported/Conflicting/Inconclusive/Out of scope.",
+  "records": [
+    {
+      "id": "TL-SP-001",
+      "version": 1,
+      "category": "Documents & requirements",
+      "service": "Citizen Information Service (SIC)",
+      "claim": "To request public information from São Paulo city hall, you must provide your full name, e-mail or physical address, a clear description, and a CPF number or another valid ID.",
+      "state": "Supported",
+      "justification": "Primary official SP156 service page states this directly.",
+      "consulted_on": "2026-12-18",
+      "source": {
+        "publisher": "Prefeitura de São Paulo — Portal SP156",
+        "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?conteudo=932",
+        "exact_excerpt_pt": "Nome completo; E-mail ou endereço físico; Descrição clara e objetiva da informação desejada. Documentos necessários: Número do CPF ou outro documento de identificação válido como CNH, passaporte, RG, entre outros.",
+        "page_updated": "2025-10-21",
+        "exact_excerpt": "Nome completo; E-mail ou endereço físico; Descrição clara e objetiva da informação desejada. Documentos necessários: Número do CPF ou outro documento de identificação válido como CNH, passaporte, RG, entre outros."
+      },
+      "schema": {
+        "proposition": {
+          "subject": "public information request SIC",
+          "predicate": "requires",
+          "object": "full name email address description CPF ID",
+          "polarity": 1
+        },
+        "variants": [
+          "documentos sic informacao publica cpf nome email",
+          "what documents request public information"
+        ],
+        "required_terms": [
+          [
+            "sic",
+            "informacao",
+            "information"
+          ],
+          [
+            "documento",
+            "documentos",
+            "cpf",
+            "nome",
+            "email"
+          ]
+        ],
+        "entities": [
+          "SIC",
+          "e-SIC"
+        ],
+        "numbers": [],
+        "conditions": []
+      },
+      "country": "BR"
+    },
+    {
+      "id": "TL-SP-002",
+      "version": 1,
+      "category": "Deadlines",
+      "service": "Citizen Information Service (SIC)",
+      "claim": "The initial response to a public-information request takes up to 20 days, extendable by 10 more days.",
+      "state": "Supported",
+      "justification": "Primary official SP156 service page states this directly.",
+      "consulted_on": "2026-12-18",
+      "source": {
+        "publisher": "Prefeitura de São Paulo — Portal SP156",
+        "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?conteudo=932",
+        "exact_excerpt_pt": "Resposta inicial: até 20 dias, prorrogáveis por mais 10 dias.",
+        "page_updated": "2025-10-21",
+        "exact_excerpt": "Resposta inicial: até 20 dias, prorrogáveis por mais 10 dias."
+      },
+      "schema": {
+        "proposition": {
+          "subject": "SIC initial response",
+          "predicate": "takes up to",
+          "object": "20 days extendable 10",
+          "polarity": 1
+        },
+        "variants": [
+          "prazo resposta sic 20 dias prorrogavel 10",
+          "sic response deadline 20 days"
+        ],
+        "required_terms": [
+          [
+            "sic",
+            "informacao",
+            "information"
+          ],
+          [
+            "prazo",
+            "resposta",
+            "deadline",
+            "response"
+          ]
+        ],
+        "entities": [
+          "SIC"
+        ],
+        "numbers": [
+          "20",
+          "10"
+        ],
+        "conditions": [
+          "extendable by 10 more days"
+        ]
+      },
+      "country": "BR"
+    },
+    {
+      "id": "TL-SP-003",
+      "version": 1,
+      "category": "Channels",
+      "service": "Citizen Information Service (SIC)",
+      "claim": "A public-information request can be filed via the e-SIC system, by letter, or in person.",
+      "state": "Supported",
+      "justification": "Primary official SP156 service page states this directly.",
+      "consulted_on": "2026-12-18",
+      "source": {
+        "publisher": "Prefeitura de São Paulo — Portal SP156",
+        "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?conteudo=932",
+        "exact_excerpt_pt": "A solicitação pode ser realizada via Sistema e-SIC, carta ou presencialmente.",
+        "page_updated": "2025-10-21",
+        "exact_excerpt": "A solicitação pode ser realizada via Sistema e-SIC, carta ou presencialmente."
+      },
+      "schema": {
+        "proposition": {
+          "subject": "public information request",
+          "predicate": "filed via",
+          "object": "e-SIC letter in person",
+          "polarity": 1
+        },
+        "variants": [
+          "canal sic e-sic carta presencial",
+          "file information request channel"
+        ],
+        "required_terms": [
+          [
+            "sic",
+            "informacao",
+            "information"
+          ],
+          [
+            "canal",
+            "carta",
+            "presencial",
+            "eletronico",
+            "channel"
+          ]
+        ],
+        "entities": [
+          "SIC",
+          "e-SIC"
+        ],
+        "numbers": [],
+        "conditions": []
+      },
+      "country": "BR"
+    },
+    {
+      "id": "TL-SP-004",
+      "version": 1,
+      "category": "Documents & requirements",
+      "service": "Free tree seedlings",
+      "claim": "Requesting free tree seedlings requires attaching an official photo ID copy and a recent IPTU property-tax document or proof of IPTU exemption.",
+      "state": "Supported",
+      "justification": "Primary official SP156 service page states this directly.",
+      "consulted_on": "2026-12-18",
+      "source": {
+        "publisher": "Prefeitura de São Paulo — Portal SP156",
+        "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?servico=3670",
+        "exact_excerpt_pt": "Documento oficial com foto do solicitante - anexar cópia no formulário; IPTU recente do imóvel onde será realizado o plantio ou documento que comprove a isenção do IPTU - anexar no formulário.",
+        "page_updated": "2025-11-17",
+        "exact_excerpt": "Documento oficial com foto do solicitante - anexar cópia no formulário; IPTU recente do imóvel onde será realizado o plantio ou documento que comprove a isenção do IPTU - anexar no formulário."
+      },
+      "schema": {
+        "proposition": {
+          "subject": "free tree seedlings request",
+          "predicate": "requires",
+          "object": "photo ID IPTU document",
+          "polarity": 1
+        },
+        "variants": [
+          "documentos muda arvore gratis iptu foto",
+          "seedlings documents iptu"
+        ],
+        "required_terms": [
+          [
+            "muda",
+            "mudas",
+            "seedling",
+            "seedlings",
+            "arvore"
+          ],
+          [
+            "documento",
+            "documentos",
+            "iptu",
+            "foto"
+          ]
+        ],
+        "entities": [
+          "IPTU"
+        ],
+        "numbers": [],
+        "conditions": []
+      },
+      "country": "BR"
+    },
+    {
+      "id": "TL-SP-005",
+      "version": 1,
+      "category": "Deadlines",
+      "service": "Free tree seedlings",
+      "claim": "The maximum deadline for the free tree-seedling service is 30 days.",
+      "state": "Supported",
+      "justification": "Primary official SP156 service page states this directly.",
+      "consulted_on": "2026-12-18",
+      "source": {
+        "publisher": "Prefeitura de São Paulo — Portal SP156",
+        "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?servico=3670",
+        "exact_excerpt_pt": "PRAZO MÁXIMO: 30 dias.",
+        "page_updated": "2025-11-17",
+        "exact_excerpt": "PRAZO MÁXIMO: 30 dias."
+      },
+      "schema": {
+        "proposition": {
+          "subject": "free tree seedlings service",
+          "predicate": "maximum deadline",
+          "object": "30 days",
+          "polarity": 1
+        },
+        "variants": [
+          "prazo muda arvore 30 dias",
+          "seedlings deadline 30 days"
+        ],
+        "required_terms": [
+          [
+            "muda",
+            "mudas",
+            "seedling",
+            "seedlings",
+            "arvore"
+          ],
+          [
+            "prazo",
+            "deadline",
+            "dias",
+            "days"
+          ]
+        ],
+        "entities": [],
+        "numbers": [
+          "30"
+        ],
+        "conditions": []
+      },
+      "country": "BR"
+    },
+    {
+      "id": "TL-SP-006",
+      "version": 1,
+      "category": "Channels",
+      "service": "Free tree seedlings",
+      "claim": "Free tree seedlings are requested electronically through the SP156 portal.",
+      "state": "Supported",
+      "justification": "Primary official SP156 service page states this directly.",
+      "consulted_on": "2026-12-18",
+      "source": {
+        "publisher": "Prefeitura de São Paulo — Portal SP156",
+        "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?servico=3670",
+        "exact_excerpt_pt": "Eletrônico: Portal de Atendimento SP156 (você já está aqui!).",
+        "page_updated": "2025-11-17",
+        "exact_excerpt": "Eletrônico: Portal de Atendimento SP156 (você já está aqui!)."
+      },
+      "schema": {
+        "proposition": {
+          "subject": "free tree seedlings",
+          "predicate": "requested via",
+          "object": "SP156 portal electronic",
+          "polarity": 1
+        },
+        "variants": [
+          "canal muda sp156 eletronico portal",
+          "seedlings channel portal"
+        ],
+        "required_terms": [
+          [
+            "muda",
+            "mudas",
+            "seedling",
+            "seedlings"
+          ],
+          [
+            "canal",
+            "portal",
+            "eletronico",
+            "sp156"
+          ]
+        ],
+        "entities": [
+          "SP156"
+        ],
+        "numbers": [],
+        "conditions": []
+      },
+      "country": "BR"
+    },
+    {
+      "id": "TL-SP-007",
+      "version": 1,
+      "category": "Documents & requirements",
+      "service": "Leve Leite milk program",
+      "claim": "Leve Leite enrollment requires the child's ID or birth certificate (original), the guardian's ID (original), and proof of the delivery address.",
+      "state": "Supported",
+      "justification": "Primary official SP156 service page states this directly.",
+      "consulted_on": "2026-12-18",
+      "source": {
+        "publisher": "Prefeitura de São Paulo — Portal SP156",
+        "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?t=&a=NTgx&conteudo=2461",
+        "exact_excerpt_pt": "Documento de identificação ou certidão de nascimento da criança – original; Documento de identificação do responsável (RG, CPF, CNH ou RNE) – original; Comprovante de endereço completo do local em que o leite será entregue.",
+        "page_updated": "2026-10-20",
+        "exact_excerpt": "Documento de identificação ou certidão de nascimento da criança – original; Documento de identificação do responsável (RG, CPF, CNH ou RNE) – original; Comprovante de endereço completo do local em que o leite será entregue."
+      },
+      "schema": {
+        "proposition": {
+          "subject": "Leve Leite enrollment",
+          "predicate": "requires",
+          "object": "child ID birth certificate guardian ID proof address",
+          "polarity": 1
+        },
+        "variants": [
+          "documentos leve leite crianca responsavel endereco certidao",
+          "leve leite documents child guardian"
+        ],
+        "required_terms": [
+          [
+            "leite",
+            "milk"
+          ],
+          [
+            "documento",
+            "documentos",
+            "certidao",
+            "responsavel",
+            "endereco"
+          ]
+        ],
+        "entities": [
+          "Leve Leite"
+        ],
+        "numbers": [],
+        "conditions": [
+          "original documents"
+        ]
+      },
+      "country": "BR"
+    },
+    {
+      "id": "TL-SP-008",
+      "version": 1,
+      "category": "Deadlines",
+      "service": "Leve Leite milk program",
+      "claim": "The maximum deadline for Leve Leite enrollment is 75 days.",
+      "state": "Supported",
+      "justification": "Primary official SP156 service page states this directly.",
+      "consulted_on": "2026-12-18",
+      "source": {
+        "publisher": "Prefeitura de São Paulo — Portal SP156",
+        "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?t=&a=NTgx&conteudo=2461",
+        "exact_excerpt_pt": "PRAZO MÁXIMO: 75 dias.",
+        "page_updated": "2026-10-20",
+        "exact_excerpt": "PRAZO MÁXIMO: 75 dias."
+      },
+      "schema": {
+        "proposition": {
+          "subject": "Leve Leite enrollment",
+          "predicate": "maximum deadline",
+          "object": "75 days",
+          "polarity": 1
+        },
+        "variants": [
+          "prazo leve leite 75 dias inscricao",
+          "leve leite deadline 75 days enrollment"
+        ],
+        "required_terms": [
+          [
+            "leite",
+            "milk"
+          ],
+          [
+            "prazo",
+            "deadline",
+            "dias",
+            "days",
+            "inscricao",
+            "enrollment"
+          ]
+        ],
+        "entities": [
+          "Leve Leite"
+        ],
+        "numbers": [
+          "75"
+        ],
+        "conditions": []
+      },
+      "country": "BR"
+    },
+    {
+      "id": "TL-SP-009",
+      "version": 1,
+      "category": "Channels",
+      "service": "Leve Leite milk program",
+      "claim": "Enrolled children apply in person at their school unit; waitlist participation is automatic for CadÚnico families in São Paulo.",
+      "state": "Supported",
+      "justification": "Primary official SP156 service page states this directly.",
+      "consulted_on": "2026-12-18",
+      "source": {
+        "publisher": "Prefeitura de São Paulo — Portal SP156",
+        "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?t=&a=NTgx&conteudo=2461",
+        "exact_excerpt_pt": "Presencial: Unidade escolar em que a criança está matriculada. A participação é automática quando a família entra na fila de espera por uma vaga na Rede Municipal de Ensino para quem tiver CadÚnico no município de São Paulo.",
+        "page_updated": "2026-10-20",
+        "exact_excerpt": "Presencial: Unidade escolar em que a criança está matriculada. A participação é automática quando a família entra na fila de espera por uma vaga na Rede Municipal de Ensino para quem tiver CadÚnico no município de São Paulo."
+      },
+      "schema": {
+        "proposition": {
+          "subject": "Leve Leite application",
+          "predicate": "in person at",
+          "object": "school unit automatic waitlist CadUnico",
+          "polarity": 1
+        },
+        "variants": [
+          "canal leve leite escola presencial cadunico fila",
+          "leve leite school channel"
+        ],
+        "required_terms": [
+          [
+            "leite",
+            "milk"
+          ],
+          [
+            "escola",
+            "school",
+            "presencial",
+            "canal",
+            "cadunico"
+          ]
+        ],
+        "entities": [
+          "Leve Leite",
+          "CadÚnico"
+        ],
+        "numbers": [],
+        "conditions": [
+          "family in CadÚnico waitlist"
+        ]
+      },
+      "country": "BR"
+    },
+    {
+      "id": "TL-SP-010",
+      "version": 1,
+      "category": "Documents & requirements",
+      "service": "Environmental negative certificate",
+      "claim": "The environmental certificate requires a scanned CPF/CNPJ copy, official photo ID, and a copy of the IPTU or property registration.",
+      "state": "Supported",
+      "justification": "Primary official SP156 service page states this directly.",
+      "consulted_on": "2026-12-18",
+      "source": {
+        "publisher": "Prefeitura de São Paulo — Portal SP156",
+        "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?servico=3587",
+        "exact_excerpt_pt": "Cópia digitalizada do CPF ou CNPJ; Documento oficial de identificação com foto (RG, CNH). Cópia simples ou digitalizada do IPTU ou da Matrícula do Imóvel.",
+        "page_updated": "2026-08-27",
+        "exact_excerpt": "Cópia digitalizada do CPF ou CNPJ; Documento oficial de identificação com foto (RG, CNH). Cópia simples ou digitalizada do IPTU ou da Matrícula do Imóvel."
+      },
+      "schema": {
+        "proposition": {
+          "subject": "environmental certificate",
+          "predicate": "requires",
+          "object": "CPF CNPJ photo ID IPTU property registration",
+          "polarity": 1
+        },
+        "variants": [
+          "documentos certidao ambiental cpf cnpj iptu",
+          "environmental certificate documents"
+        ],
+        "required_terms": [
+          [
+            "certidao",
+            "certificate",
+            "ambiental",
+            "environmental"
+          ],
+          [
+            "documento",
+            "documentos",
+            "cpf",
+            "cnpj",
+            "iptu"
+          ]
+        ],
+        "entities": [
+          "IPTU"
+        ],
+        "numbers": [],
+        "conditions": []
+      },
+      "country": "BR"
+    },
+    {
+      "id": "TL-SP-011",
+      "version": 1,
+      "category": "Deadlines",
+      "service": "Environmental negative certificate",
+      "claim": "The environmental certificate takes up to 30 business days after proof of payment.",
+      "state": "Supported",
+      "justification": "Primary official SP156 service page states this directly.",
+      "consulted_on": "2026-12-18",
+      "source": {
+        "publisher": "Prefeitura de São Paulo — Portal SP156",
+        "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?servico=3587",
+        "exact_excerpt_pt": "30 dias úteis para análise das informações e expedição da certidão após a comprovação de pagamento.",
+        "page_updated": "2026-08-27",
+        "exact_excerpt": "30 dias úteis para análise das informações e expedição da certidão após a comprovação de pagamento."
+      },
+      "schema": {
+        "proposition": {
+          "subject": "environmental certificate",
+          "predicate": "takes up to",
+          "object": "30 business days after payment",
+          "polarity": 1
+        },
+        "variants": [
+          "prazo certidao ambiental 30 dias uteis pagamento",
+          "environmental certificate deadline 30 business days"
+        ],
+        "required_terms": [
+          [
+            "certidao",
+            "certificate",
+            "ambiental",
+            "environmental"
+          ],
+          [
+            "prazo",
+            "deadline",
+            "dias",
+            "days",
+            "pagamento"
+          ]
+        ],
+        "entities": [],
+        "numbers": [
+          "30"
+        ],
+        "conditions": [
+          "after proof of payment"
+        ]
+      },
+      "country": "BR"
+    },
+    {
+      "id": "TL-SP-012",
+      "version": 1,
+      "category": "Channels",
+      "service": "Environmental negative certificate",
+      "claim": "The environmental certificate is requested electronically through the SP156 portal.",
+      "state": "Supported",
+      "justification": "Primary official SP156 service page states this directly.",
+      "consulted_on": "2026-12-18",
+      "source": {
+        "publisher": "Prefeitura de São Paulo — Portal SP156",
+        "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?servico=3587",
+        "exact_excerpt_pt": "Eletrônico: Portal de Atendimento SP156 (você já está aqui).",
+        "page_updated": "2026-08-27",
+        "exact_excerpt": "Eletrônico: Portal de Atendimento SP156 (você já está aqui)."
+      },
+      "schema": {
+        "proposition": {
+          "subject": "environmental certificate",
+          "predicate": "requested via",
+          "object": "SP156 portal electronic",
+          "polarity": 1
+        },
+        "variants": [
+          "canal certidao ambiental sp156 eletronico",
+          "environmental certificate channel portal"
+        ],
+        "required_terms": [
+          [
+            "certidao",
+            "certificate",
+            "ambiental"
+          ],
+          [
+            "canal",
+            "portal",
+            "eletronico",
+            "sp156"
+          ]
+        ],
+        "entities": [
+          "SP156"
+        ],
+        "numbers": [],
+        "conditions": []
+      },
+      "country": "BR"
+    },
+    {
+      "id": "TL-SP-013",
+      "version": 1,
+      "category": "Channels",
+      "service": "SP156 phone channel 0800-011-0156",
+      "claim": "From outside São Paulo city, 0800-011-0156 works only from landlines in Greater São Paulo.",
+      "state": "Conflicting",
+      "justification": "Official pages conflict: SP156 channels page says landlines only; Mooca subprefecture service chart says landlines and DDD 11 mobile phones: 'ligue 0800-011-0156 (somente para telefones fixos e celulares DDD 11)' — https://prefeitura.sp.gov.br/web/mooca/quadro_de_servicos",
+      "consulted_on": "2026-12-18",
+      "source": {
+        "publisher": "Prefeitura de São Paulo — Portal SP156",
+        "url": "https://sp156.prefeitura.sp.gov.br/portal/outros-canais-de-atendimento",
+        "exact_excerpt_pt": "Se você está fora de São Paulo, ligue 0800-011-0156, somente para telefones fixos instalados na Grande São Paulo",
+        "page_updated": null,
+        "exact_excerpt": "Se você está fora de São Paulo, ligue 0800-011-0156, somente para telefones fixos instalados na Grande São Paulo"
+      },
+      "schema": {
+        "proposition": {
+          "subject": "0800-011-0156 outside Sao Paulo city",
+          "predicate": "works only from",
+          "object": "landlines Greater Sao Paulo",
+          "polarity": 1
+        },
+        "variants": [
+          "0800 funciona celular fora sao paulo telefone fixo grande",
+          "sp156 phone mobile landline outside"
+        ],
+        "required_terms": [
+          [
+            "0800",
+            "telefone",
+            "phone",
+            "celular",
+            "mobile",
+            "fixo"
+          ],
+          [
+            "funciona",
+            "works",
+            "fora",
+            "outside",
+            "celular",
+            "mobile"
+          ]
+        ],
+        "entities": [
+          "0800-011-0156",
+          "SP156"
+        ],
+        "numbers": [
+          "08000110156"
+        ],
+        "conditions": [
+          "outside São Paulo city",
+          "Greater São Paulo"
+        ]
+      },
+      "country": "BR"
+    }
+  ],
+  "bases": {
+    "br": [
+      {
+        "id": "TL-SP-001",
+        "version": 1,
+        "category": "Documents & requirements",
+        "service": "Citizen Information Service (SIC)",
+        "claim": "To request public information from São Paulo city hall, you must provide your full name, e-mail or physical address, a clear description, and a CPF number or another valid ID.",
+        "state": "Supported",
+        "justification": "Primary official SP156 service page states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "Prefeitura de São Paulo — Portal SP156",
+          "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?conteudo=932",
+          "exact_excerpt_pt": "Nome completo; E-mail ou endereço físico; Descrição clara e objetiva da informação desejada. Documentos necessários: Número do CPF ou outro documento de identificação válido como CNH, passaporte, RG, entre outros.",
+          "page_updated": "2025-10-21",
+          "exact_excerpt": "Nome completo; E-mail ou endereço físico; Descrição clara e objetiva da informação desejada. Documentos necessários: Número do CPF ou outro documento de identificação válido como CNH, passaporte, RG, entre outros."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "public information request SIC",
+            "predicate": "requires",
+            "object": "full name email address description CPF ID",
+            "polarity": 1
+          },
+          "variants": [
+            "documentos sic informacao publica cpf nome email",
+            "what documents request public information"
+          ],
+          "required_terms": [
+            [
+              "sic",
+              "informacao",
+              "information"
+            ],
+            [
+              "documento",
+              "documentos",
+              "cpf",
+              "nome",
+              "email"
+            ]
+          ],
+          "entities": [
+            "SIC",
+            "e-SIC"
+          ],
+          "numbers": [],
+          "conditions": []
+        },
+        "country": "BR"
+      },
+      {
+        "id": "TL-SP-002",
+        "version": 1,
+        "category": "Deadlines",
+        "service": "Citizen Information Service (SIC)",
+        "claim": "The initial response to a public-information request takes up to 20 days, extendable by 10 more days.",
+        "state": "Supported",
+        "justification": "Primary official SP156 service page states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "Prefeitura de São Paulo — Portal SP156",
+          "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?conteudo=932",
+          "exact_excerpt_pt": "Resposta inicial: até 20 dias, prorrogáveis por mais 10 dias.",
+          "page_updated": "2025-10-21",
+          "exact_excerpt": "Resposta inicial: até 20 dias, prorrogáveis por mais 10 dias."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "SIC initial response",
+            "predicate": "takes up to",
+            "object": "20 days extendable 10",
+            "polarity": 1
+          },
+          "variants": [
+            "prazo resposta sic 20 dias prorrogavel 10",
+            "sic response deadline 20 days"
+          ],
+          "required_terms": [
+            [
+              "sic",
+              "informacao",
+              "information"
+            ],
+            [
+              "prazo",
+              "resposta",
+              "deadline",
+              "response"
+            ]
+          ],
+          "entities": [
+            "SIC"
+          ],
+          "numbers": [
+            "20",
+            "10"
+          ],
+          "conditions": [
+            "extendable by 10 more days"
+          ]
+        },
+        "country": "BR"
+      },
+      {
+        "id": "TL-SP-003",
+        "version": 1,
+        "category": "Channels",
+        "service": "Citizen Information Service (SIC)",
+        "claim": "A public-information request can be filed via the e-SIC system, by letter, or in person.",
+        "state": "Supported",
+        "justification": "Primary official SP156 service page states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "Prefeitura de São Paulo — Portal SP156",
+          "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?conteudo=932",
+          "exact_excerpt_pt": "A solicitação pode ser realizada via Sistema e-SIC, carta ou presencialmente.",
+          "page_updated": "2025-10-21",
+          "exact_excerpt": "A solicitação pode ser realizada via Sistema e-SIC, carta ou presencialmente."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "public information request",
+            "predicate": "filed via",
+            "object": "e-SIC letter in person",
+            "polarity": 1
+          },
+          "variants": [
+            "canal sic e-sic carta presencial",
+            "file information request channel"
+          ],
+          "required_terms": [
+            [
+              "sic",
+              "informacao",
+              "information"
+            ],
+            [
+              "canal",
+              "carta",
+              "presencial",
+              "eletronico",
+              "channel"
+            ]
+          ],
+          "entities": [
+            "SIC",
+            "e-SIC"
+          ],
+          "numbers": [],
+          "conditions": []
+        },
+        "country": "BR"
+      },
+      {
+        "id": "TL-SP-004",
+        "version": 1,
+        "category": "Documents & requirements",
+        "service": "Free tree seedlings",
+        "claim": "Requesting free tree seedlings requires attaching an official photo ID copy and a recent IPTU property-tax document or proof of IPTU exemption.",
+        "state": "Supported",
+        "justification": "Primary official SP156 service page states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "Prefeitura de São Paulo — Portal SP156",
+          "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?servico=3670",
+          "exact_excerpt_pt": "Documento oficial com foto do solicitante - anexar cópia no formulário; IPTU recente do imóvel onde será realizado o plantio ou documento que comprove a isenção do IPTU - anexar no formulário.",
+          "page_updated": "2025-11-17",
+          "exact_excerpt": "Documento oficial com foto do solicitante - anexar cópia no formulário; IPTU recente do imóvel onde será realizado o plantio ou documento que comprove a isenção do IPTU - anexar no formulário."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "free tree seedlings request",
+            "predicate": "requires",
+            "object": "photo ID IPTU document",
+            "polarity": 1
+          },
+          "variants": [
+            "documentos muda arvore gratis iptu foto",
+            "seedlings documents iptu"
+          ],
+          "required_terms": [
+            [
+              "muda",
+              "mudas",
+              "seedling",
+              "seedlings",
+              "arvore"
+            ],
+            [
+              "documento",
+              "documentos",
+              "iptu",
+              "foto"
+            ]
+          ],
+          "entities": [
+            "IPTU"
+          ],
+          "numbers": [],
+          "conditions": []
+        },
+        "country": "BR"
+      },
+      {
+        "id": "TL-SP-005",
+        "version": 1,
+        "category": "Deadlines",
+        "service": "Free tree seedlings",
+        "claim": "The maximum deadline for the free tree-seedling service is 30 days.",
+        "state": "Supported",
+        "justification": "Primary official SP156 service page states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "Prefeitura de São Paulo — Portal SP156",
+          "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?servico=3670",
+          "exact_excerpt_pt": "PRAZO MÁXIMO: 30 dias.",
+          "page_updated": "2025-11-17",
+          "exact_excerpt": "PRAZO MÁXIMO: 30 dias."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "free tree seedlings service",
+            "predicate": "maximum deadline",
+            "object": "30 days",
+            "polarity": 1
+          },
+          "variants": [
+            "prazo muda arvore 30 dias",
+            "seedlings deadline 30 days"
+          ],
+          "required_terms": [
+            [
+              "muda",
+              "mudas",
+              "seedling",
+              "seedlings",
+              "arvore"
+            ],
+            [
+              "prazo",
+              "deadline",
+              "dias",
+              "days"
+            ]
+          ],
+          "entities": [],
+          "numbers": [
+            "30"
+          ],
+          "conditions": []
+        },
+        "country": "BR"
+      },
+      {
+        "id": "TL-SP-006",
+        "version": 1,
+        "category": "Channels",
+        "service": "Free tree seedlings",
+        "claim": "Free tree seedlings are requested electronically through the SP156 portal.",
+        "state": "Supported",
+        "justification": "Primary official SP156 service page states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "Prefeitura de São Paulo — Portal SP156",
+          "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?servico=3670",
+          "exact_excerpt_pt": "Eletrônico: Portal de Atendimento SP156 (você já está aqui!).",
+          "page_updated": "2025-11-17",
+          "exact_excerpt": "Eletrônico: Portal de Atendimento SP156 (você já está aqui!)."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "free tree seedlings",
+            "predicate": "requested via",
+            "object": "SP156 portal electronic",
+            "polarity": 1
+          },
+          "variants": [
+            "canal muda sp156 eletronico portal",
+            "seedlings channel portal"
+          ],
+          "required_terms": [
+            [
+              "muda",
+              "mudas",
+              "seedling",
+              "seedlings"
+            ],
+            [
+              "canal",
+              "portal",
+              "eletronico",
+              "sp156"
+            ]
+          ],
+          "entities": [
+            "SP156"
+          ],
+          "numbers": [],
+          "conditions": []
+        },
+        "country": "BR"
+      },
+      {
+        "id": "TL-SP-007",
+        "version": 1,
+        "category": "Documents & requirements",
+        "service": "Leve Leite milk program",
+        "claim": "Leve Leite enrollment requires the child's ID or birth certificate (original), the guardian's ID (original), and proof of the delivery address.",
+        "state": "Supported",
+        "justification": "Primary official SP156 service page states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "Prefeitura de São Paulo — Portal SP156",
+          "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?t=&a=NTgx&conteudo=2461",
+          "exact_excerpt_pt": "Documento de identificação ou certidão de nascimento da criança – original; Documento de identificação do responsável (RG, CPF, CNH ou RNE) – original; Comprovante de endereço completo do local em que o leite será entregue.",
+          "page_updated": "2026-10-20",
+          "exact_excerpt": "Documento de identificação ou certidão de nascimento da criança – original; Documento de identificação do responsável (RG, CPF, CNH ou RNE) – original; Comprovante de endereço completo do local em que o leite será entregue."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "Leve Leite enrollment",
+            "predicate": "requires",
+            "object": "child ID birth certificate guardian ID proof address",
+            "polarity": 1
+          },
+          "variants": [
+            "documentos leve leite crianca responsavel endereco certidao",
+            "leve leite documents child guardian"
+          ],
+          "required_terms": [
+            [
+              "leite",
+              "milk"
+            ],
+            [
+              "documento",
+              "documentos",
+              "certidao",
+              "responsavel",
+              "endereco"
+            ]
+          ],
+          "entities": [
+            "Leve Leite"
+          ],
+          "numbers": [],
+          "conditions": [
+            "original documents"
+          ]
+        },
+        "country": "BR"
+      },
+      {
+        "id": "TL-SP-008",
+        "version": 1,
+        "category": "Deadlines",
+        "service": "Leve Leite milk program",
+        "claim": "The maximum deadline for Leve Leite enrollment is 75 days.",
+        "state": "Supported",
+        "justification": "Primary official SP156 service page states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "Prefeitura de São Paulo — Portal SP156",
+          "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?t=&a=NTgx&conteudo=2461",
+          "exact_excerpt_pt": "PRAZO MÁXIMO: 75 dias.",
+          "page_updated": "2026-10-20",
+          "exact_excerpt": "PRAZO MÁXIMO: 75 dias."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "Leve Leite enrollment",
+            "predicate": "maximum deadline",
+            "object": "75 days",
+            "polarity": 1
+          },
+          "variants": [
+            "prazo leve leite 75 dias inscricao",
+            "leve leite deadline 75 days enrollment"
+          ],
+          "required_terms": [
+            [
+              "leite",
+              "milk"
+            ],
+            [
+              "prazo",
+              "deadline",
+              "dias",
+              "days",
+              "inscricao",
+              "enrollment"
+            ]
+          ],
+          "entities": [
+            "Leve Leite"
+          ],
+          "numbers": [
+            "75"
+          ],
+          "conditions": []
+        },
+        "country": "BR"
+      },
+      {
+        "id": "TL-SP-009",
+        "version": 1,
+        "category": "Channels",
+        "service": "Leve Leite milk program",
+        "claim": "Enrolled children apply in person at their school unit; waitlist participation is automatic for CadÚnico families in São Paulo.",
+        "state": "Supported",
+        "justification": "Primary official SP156 service page states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "Prefeitura de São Paulo — Portal SP156",
+          "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?t=&a=NTgx&conteudo=2461",
+          "exact_excerpt_pt": "Presencial: Unidade escolar em que a criança está matriculada. A participação é automática quando a família entra na fila de espera por uma vaga na Rede Municipal de Ensino para quem tiver CadÚnico no município de São Paulo.",
+          "page_updated": "2026-10-20",
+          "exact_excerpt": "Presencial: Unidade escolar em que a criança está matriculada. A participação é automática quando a família entra na fila de espera por uma vaga na Rede Municipal de Ensino para quem tiver CadÚnico no município de São Paulo."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "Leve Leite application",
+            "predicate": "in person at",
+            "object": "school unit automatic waitlist CadUnico",
+            "polarity": 1
+          },
+          "variants": [
+            "canal leve leite escola presencial cadunico fila",
+            "leve leite school channel"
+          ],
+          "required_terms": [
+            [
+              "leite",
+              "milk"
+            ],
+            [
+              "escola",
+              "school",
+              "presencial",
+              "canal",
+              "cadunico"
+            ]
+          ],
+          "entities": [
+            "Leve Leite",
+            "CadÚnico"
+          ],
+          "numbers": [],
+          "conditions": [
+            "family in CadÚnico waitlist"
+          ]
+        },
+        "country": "BR"
+      },
+      {
+        "id": "TL-SP-010",
+        "version": 1,
+        "category": "Documents & requirements",
+        "service": "Environmental negative certificate",
+        "claim": "The environmental certificate requires a scanned CPF/CNPJ copy, official photo ID, and a copy of the IPTU or property registration.",
+        "state": "Supported",
+        "justification": "Primary official SP156 service page states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "Prefeitura de São Paulo — Portal SP156",
+          "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?servico=3587",
+          "exact_excerpt_pt": "Cópia digitalizada do CPF ou CNPJ; Documento oficial de identificação com foto (RG, CNH). Cópia simples ou digitalizada do IPTU ou da Matrícula do Imóvel.",
+          "page_updated": "2026-08-27",
+          "exact_excerpt": "Cópia digitalizada do CPF ou CNPJ; Documento oficial de identificação com foto (RG, CNH). Cópia simples ou digitalizada do IPTU ou da Matrícula do Imóvel."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "environmental certificate",
+            "predicate": "requires",
+            "object": "CPF CNPJ photo ID IPTU property registration",
+            "polarity": 1
+          },
+          "variants": [
+            "documentos certidao ambiental cpf cnpj iptu",
+            "environmental certificate documents"
+          ],
+          "required_terms": [
+            [
+              "certidao",
+              "certificate",
+              "ambiental",
+              "environmental"
+            ],
+            [
+              "documento",
+              "documentos",
+              "cpf",
+              "cnpj",
+              "iptu"
+            ]
+          ],
+          "entities": [
+            "IPTU"
+          ],
+          "numbers": [],
+          "conditions": []
+        },
+        "country": "BR"
+      },
+      {
+        "id": "TL-SP-011",
+        "version": 1,
+        "category": "Deadlines",
+        "service": "Environmental negative certificate",
+        "claim": "The environmental certificate takes up to 30 business days after proof of payment.",
+        "state": "Supported",
+        "justification": "Primary official SP156 service page states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "Prefeitura de São Paulo — Portal SP156",
+          "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?servico=3587",
+          "exact_excerpt_pt": "30 dias úteis para análise das informações e expedição da certidão após a comprovação de pagamento.",
+          "page_updated": "2026-08-27",
+          "exact_excerpt": "30 dias úteis para análise das informações e expedição da certidão após a comprovação de pagamento."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "environmental certificate",
+            "predicate": "takes up to",
+            "object": "30 business days after payment",
+            "polarity": 1
+          },
+          "variants": [
+            "prazo certidao ambiental 30 dias uteis pagamento",
+            "environmental certificate deadline 30 business days"
+          ],
+          "required_terms": [
+            [
+              "certidao",
+              "certificate",
+              "ambiental",
+              "environmental"
+            ],
+            [
+              "prazo",
+              "deadline",
+              "dias",
+              "days",
+              "pagamento"
+            ]
+          ],
+          "entities": [],
+          "numbers": [
+            "30"
+          ],
+          "conditions": [
+            "after proof of payment"
+          ]
+        },
+        "country": "BR"
+      },
+      {
+        "id": "TL-SP-012",
+        "version": 1,
+        "category": "Channels",
+        "service": "Environmental negative certificate",
+        "claim": "The environmental certificate is requested electronically through the SP156 portal.",
+        "state": "Supported",
+        "justification": "Primary official SP156 service page states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "Prefeitura de São Paulo — Portal SP156",
+          "url": "https://sp156.prefeitura.sp.gov.br/portal/servicos/informacao?servico=3587",
+          "exact_excerpt_pt": "Eletrônico: Portal de Atendimento SP156 (você já está aqui).",
+          "page_updated": "2026-08-27",
+          "exact_excerpt": "Eletrônico: Portal de Atendimento SP156 (você já está aqui)."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "environmental certificate",
+            "predicate": "requested via",
+            "object": "SP156 portal electronic",
+            "polarity": 1
+          },
+          "variants": [
+            "canal certidao ambiental sp156 eletronico",
+            "environmental certificate channel portal"
+          ],
+          "required_terms": [
+            [
+              "certidao",
+              "certificate",
+              "ambiental"
+            ],
+            [
+              "canal",
+              "portal",
+              "eletronico",
+              "sp156"
+            ]
+          ],
+          "entities": [
+            "SP156"
+          ],
+          "numbers": [],
+          "conditions": []
+        },
+        "country": "BR"
+      },
+      {
+        "id": "TL-SP-013",
+        "version": 1,
+        "category": "Channels",
+        "service": "SP156 phone channel 0800-011-0156",
+        "claim": "From outside São Paulo city, 0800-011-0156 works only from landlines in Greater São Paulo.",
+        "state": "Conflicting",
+        "justification": "Official pages conflict: SP156 channels page says landlines only; Mooca subprefecture service chart says landlines and DDD 11 mobile phones: 'ligue 0800-011-0156 (somente para telefones fixos e celulares DDD 11)' — https://prefeitura.sp.gov.br/web/mooca/quadro_de_servicos",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "Prefeitura de São Paulo — Portal SP156",
+          "url": "https://sp156.prefeitura.sp.gov.br/portal/outros-canais-de-atendimento",
+          "exact_excerpt_pt": "Se você está fora de São Paulo, ligue 0800-011-0156, somente para telefones fixos instalados na Grande São Paulo",
+          "page_updated": null,
+          "exact_excerpt": "Se você está fora de São Paulo, ligue 0800-011-0156, somente para telefones fixos instalados na Grande São Paulo"
+        },
+        "schema": {
+          "proposition": {
+            "subject": "0800-011-0156 outside Sao Paulo city",
+            "predicate": "works only from",
+            "object": "landlines Greater Sao Paulo",
+            "polarity": 1
+          },
+          "variants": [
+            "0800 funciona celular fora sao paulo telefone fixo grande",
+            "sp156 phone mobile landline outside"
+          ],
+          "required_terms": [
+            [
+              "0800",
+              "telefone",
+              "phone",
+              "celular",
+              "mobile",
+              "fixo"
+            ],
+            [
+              "funciona",
+              "works",
+              "fora",
+              "outside",
+              "celular",
+              "mobile"
+            ]
+          ],
+          "entities": [
+            "0800-011-0156",
+            "SP156"
+          ],
+          "numbers": [
+            "08000110156"
+          ],
+          "conditions": [
+            "outside São Paulo city",
+            "Greater São Paulo"
+          ]
+        },
+        "country": "BR"
+      }
+    ],
+    "us": [
+      {
+        "id": "TL-US-001",
+        "version": 1,
+        "country": "US",
+        "category": "Channels",
+        "service": "Flood safety (Ready.gov)",
+        "claim": "Just six inches of moving flood water can knock you down.",
+        "state": "Supported",
+        "justification": "Primary official source states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "Ready.gov — U.S. Department of Homeland Security",
+          "url": "https://www.ready.gov/floods",
+          "exact_excerpt": "Remember, just six inches of moving water can knock you down, and one foot of moving water can sweep your vehicle away.",
+          "exact_excerpt_pt": "Remember, just six inches of moving water can knock you down, and one foot of moving water can sweep your vehicle away."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "Flood safety (Ready.gov)",
+            "predicate": "states",
+            "object": "Just six inches of moving flood water can knock you down.",
+            "polarity": 1
+          },
+          "variants": [
+            "Just six inches of moving flood water can knock you down."
+          ],
+          "required_terms": [
+            [
+              "flood",
+              "water"
+            ],
+            [
+              "six",
+              "inches",
+              "knock"
+            ]
+          ],
+          "entities": [
+            "Ready.gov"
+          ],
+          "numbers": [],
+          "conditions": []
+        }
+      },
+      {
+        "id": "TL-US-002",
+        "version": 1,
+        "country": "US",
+        "category": "Deadlines",
+        "service": "Hurricane warning (NWS)",
+        "claim": "A hurricane warning means hurricane conditions are expected within 36 hours.",
+        "state": "Supported",
+        "justification": "Primary official source states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "National Weather Service — weather.gov",
+          "url": "https://www.weather.gov/mfl/hurricanes",
+          "exact_excerpt": "HURRICANE WARNING: Hurricane conditions are expected in the specified area of the warning within 36 hours.",
+          "exact_excerpt_pt": "HURRICANE WARNING: Hurricane conditions are expected in the specified area of the warning within 36 hours."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "Hurricane warning (NWS)",
+            "predicate": "states",
+            "object": "A hurricane warning means hurricane conditions are expected within 36 hours.",
+            "polarity": 1
+          },
+          "variants": [
+            "A hurricane warning means hurricane conditions are expected within 36 hours."
+          ],
+          "required_terms": [
+            [
+              "hurricane"
+            ],
+            [
+              "warning",
+              "expected"
+            ]
+          ],
+          "entities": [],
+          "numbers": [
+            "36"
+          ],
+          "conditions": []
+        }
+      },
+      {
+        "id": "TL-US-003",
+        "version": 1,
+        "country": "US",
+        "category": "Deadlines",
+        "service": "Hurricane watch (NWS)",
+        "claim": "A hurricane watch means hurricane conditions are possible within 48 hours.",
+        "state": "Supported",
+        "justification": "Primary official source states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "National Weather Service — weather.gov",
+          "url": "https://www.weather.gov/mfl/hurricanes",
+          "exact_excerpt": "HURRICANE WATCH: Hurricane conditions are possible in the specified area of the watch within 48 hours.",
+          "exact_excerpt_pt": "HURRICANE WATCH: Hurricane conditions are possible in the specified area of the watch within 48 hours."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "Hurricane watch (NWS)",
+            "predicate": "states",
+            "object": "A hurricane watch means hurricane conditions are possible within 48 hours.",
+            "polarity": 1
+          },
+          "variants": [
+            "A hurricane watch means hurricane conditions are possible within 48 hours."
+          ],
+          "required_terms": [
+            [
+              "hurricane"
+            ],
+            [
+              "watch",
+              "possible"
+            ]
+          ],
+          "entities": [],
+          "numbers": [
+            "48"
+          ],
+          "conditions": []
+        }
+      },
+      {
+        "id": "TL-US-004",
+        "version": 1,
+        "country": "US",
+        "category": "Deadlines",
+        "service": "Social Security retirement (SSA)",
+        "claim": "For people born in 1960 or later, the full Social Security retirement age is 67.",
+        "state": "Supported",
+        "justification": "Primary official source states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "Social Security Administration — ssa.gov",
+          "url": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+          "exact_excerpt": "1960 and later | 67",
+          "exact_excerpt_pt": "1960 and later | 67"
+        },
+        "schema": {
+          "proposition": {
+            "subject": "Social Security retirement (SSA)",
+            "predicate": "states",
+            "object": "For people born in 1960 or later, the full Social Security retirement age is 67.",
+            "polarity": 1
+          },
+          "variants": [
+            "For people born in 1960 or later, the full Social Security retirement age is 67."
+          ],
+          "required_terms": [
+            [
+              "retirement",
+              "social"
+            ],
+            [
+              "age",
+              "born"
+            ]
+          ],
+          "entities": [
+            "Social Security"
+          ],
+          "numbers": [
+            "1960",
+            "67"
+          ],
+          "conditions": []
+        }
+      },
+      {
+        "id": "TL-US-005",
+        "version": 1,
+        "country": "US",
+        "category": "Channels",
+        "service": "New adult passport (USAGov)",
+        "claim": "A new adult passport must be applied for in person; it cannot be done online.",
+        "state": "Supported",
+        "justification": "Primary official source states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "USAGov — usa.gov",
+          "url": "https://www.usa.gov/apply-adult-passport",
+          "exact_excerpt": "You must apply in person at a passport acceptance facility for a new passport. It cannot be done online",
+          "exact_excerpt_pt": "You must apply in person at a passport acceptance facility for a new passport. It cannot be done online"
+        },
+        "schema": {
+          "proposition": {
+            "subject": "New adult passport (USAGov)",
+            "predicate": "states",
+            "object": "A new adult passport must be applied for in person; it cannot be done online.",
+            "polarity": -1
+          },
+          "variants": [
+            "A new adult passport must be applied for in person; it cannot be done online."
+          ],
+          "required_terms": [
+            [
+              "passport"
+            ],
+            [
+              "online",
+              "person",
+              "apply"
+            ]
+          ],
+          "entities": [],
+          "numbers": [],
+          "conditions": []
+        }
+      },
+      {
+        "id": "TL-US-006",
+        "version": 1,
+        "country": "US",
+        "category": "Deadlines",
+        "service": "ESTA / Visa Waiver (USAGov)",
+        "claim": "An approved ESTA is generally valid for two years.",
+        "state": "Supported",
+        "justification": "Primary official source states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "USAGov — usa.gov",
+          "url": "https://www.usa.gov/visa-waiver-esta",
+          "exact_excerpt": "Each approved ESTA application is generally valid for two years.",
+          "exact_excerpt_pt": "Each approved ESTA application is generally valid for two years."
+        },
+        "schema": {
+          "proposition": {
+            "subject": "ESTA / Visa Waiver (USAGov)",
+            "predicate": "states",
+            "object": "An approved ESTA is generally valid for two years.",
+            "polarity": 1
+          },
+          "variants": [
+            "An approved ESTA is generally valid for two years."
+          ],
+          "required_terms": [
+            [
+              "esta"
+            ],
+            [
+              "valid",
+              "years",
+              "approved"
+            ]
+          ],
+          "entities": [
+            "ESTA"
+          ],
+          "numbers": [],
+          "conditions": []
+        }
+      }
+    ],
+    "jp": [
+      {
+        "id": "TL-JP-001",
+        "version": 1,
+        "country": "JP",
+        "category": "Channels",
+        "service": "新宿区 燃やすごみ",
+        "claim": "新宿区では、燃やすごみの収集は週2回です。",
+        "state": "Supported",
+        "justification": "Primary official source states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "新宿区公式ホームページ",
+          "url": "https://www.city.shinjuku.lg.jp/seikatsu/file09_01_00002.html",
+          "exact_excerpt": "燃やすごみの収集は週2回です。祝日も曜日どおりに収集します。（日曜日・年末年始は除く）",
+          "exact_excerpt_pt": "燃やすごみの収集は週2回です。祝日も曜日どおりに収集します。（日曜日・年末年始は除く）"
+        },
+        "schema": {
+          "proposition": {
+            "subject": "新宿区 燃やすごみ",
+            "predicate": "states",
+            "object": "新宿区では、燃やすごみの収集は週2回です。",
+            "polarity": 1
+          },
+          "variants": [
+            "新宿区では、燃やすごみの収集は週2回です。"
+          ],
+          "required_terms": [
+            [
+              "燃やすごみ"
+            ],
+            [
+              "収集",
+              "週"
+            ]
+          ],
+          "entities": [],
+          "numbers": [
+            "2"
+          ],
+          "conditions": []
+        }
+      },
+      {
+        "id": "TL-JP-002",
+        "version": 1,
+        "country": "JP",
+        "category": "Deadlines",
+        "service": "新宿区 燃やすごみ",
+        "claim": "新宿区では、燃やすごみは収集日の朝8時までに集積所へ出します。",
+        "state": "Supported",
+        "justification": "Primary official source states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "新宿区公式ホームページ",
+          "url": "https://www.city.shinjuku.lg.jp/seikatsu/file09_01_00002.html",
+          "exact_excerpt": "週2回の収集日の朝8時までに集積所へ出してください。",
+          "exact_excerpt_pt": "週2回の収集日の朝8時までに集積所へ出してください。"
+        },
+        "schema": {
+          "proposition": {
+            "subject": "新宿区 燃やすごみ",
+            "predicate": "states",
+            "object": "新宿区では、燃やすごみは収集日の朝8時までに集積所へ出します。",
+            "polarity": 1
+          },
+          "variants": [
+            "新宿区では、燃やすごみは収集日の朝8時までに集積所へ出します。"
+          ],
+          "required_terms": [
+            [
+              "燃やすごみ",
+              "ごみ"
+            ],
+            [
+              "朝",
+              "集積所"
+            ]
+          ],
+          "entities": [],
+          "numbers": [
+            "8"
+          ],
+          "conditions": []
+        }
+      },
+      {
+        "id": "TL-JP-003",
+        "version": 1,
+        "country": "JP",
+        "category": "Documents & requirements",
+        "service": "新宿区 粗大ごみ",
+        "claim": "新宿区では、一辺の長さがおおむね30cmを超える家具などは粗大ごみです。",
+        "state": "Supported",
+        "justification": "Primary official source states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "新宿区公式ホームページ",
+          "url": "https://www.city.shinjuku.lg.jp/seikatsu/seiso01_001025.html",
+          "exact_excerpt": "一辺の長さがおおむね30cmを超える家具、寝具、電気製品、自転車などは粗大ごみです。",
+          "exact_excerpt_pt": "一辺の長さがおおむね30cmを超える家具、寝具、電気製品、自転車などは粗大ごみです。"
+        },
+        "schema": {
+          "proposition": {
+            "subject": "新宿区 粗大ごみ",
+            "predicate": "states",
+            "object": "新宿区では、一辺の長さがおおむね30cmを超える家具などは粗大ごみです。",
+            "polarity": 1
+          },
+          "variants": [
+            "新宿区では、一辺の長さがおおむね30cmを超える家具などは粗大ごみです。"
+          ],
+          "required_terms": [
+            [
+              "粗大ごみ"
+            ],
+            [
+              "家具",
+              "一辺"
+            ]
+          ],
+          "entities": [],
+          "numbers": [
+            "30"
+          ],
+          "conditions": []
+        }
+      },
+      {
+        "id": "TL-JP-004",
+        "version": 1,
+        "country": "JP",
+        "category": "Channels",
+        "service": "東京都 外国人向け防災",
+        "claim": "東京都は、都内在住・在勤・在学の外国人向けに防災情報を紹介しています。",
+        "state": "Supported",
+        "justification": "Primary official source states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "東京都生活文化局",
+          "url": "https://www.seikatubunka.metro.tokyo.lg.jp/chiiki_tabunka/tabunka/tabunkasuishin/0000000144.html",
+          "exact_excerpt": "都内在住・在勤・在学の外国人に向けて、活用できるツールや動画、通訳付きの防災体験ツアーをご紹介します。",
+          "exact_excerpt_pt": "都内在住・在勤・在学の外国人に向けて、活用できるツールや動画、通訳付きの防災体験ツアーをご紹介します。"
+        },
+        "schema": {
+          "proposition": {
+            "subject": "東京都 外国人向け防災",
+            "predicate": "states",
+            "object": "東京都は、都内在住・在勤・在学の外国人向けに防災情報を紹介しています。",
+            "polarity": 1
+          },
+          "variants": [
+            "東京都は、都内在住・在勤・在学の外国人向けに防災情報を紹介しています。"
+          ],
+          "required_terms": [
+            [
+              "東京都",
+              "外国人"
+            ],
+            [
+              "防災"
+            ]
+          ],
+          "entities": [],
+          "numbers": [],
+          "conditions": []
+        }
+      },
+      {
+        "id": "TL-JP-005",
+        "version": 1,
+        "country": "JP",
+        "category": "Documents & requirements",
+        "service": "東京都 ヘルプカード",
+        "claim": "外国人のためのヘルプカードには、災害など緊急時の対応や情報の入手方法が記載されています。",
+        "state": "Supported",
+        "justification": "Primary official source states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "東京都生活文化局",
+          "url": "https://www.seikatubunka.metro.tokyo.lg.jp/chiiki_tabunka/tabunka/tabunkasuishin/0000000144.html",
+          "exact_excerpt": "災害・急病・怪我など緊急時の対応、情報の入手方法、日本人に支援を求める際の指差し会話集などをコンパクトに記載しています。",
+          "exact_excerpt_pt": "災害・急病・怪我など緊急時の対応、情報の入手方法、日本人に支援を求める際の指差し会話集などをコンパクトに記載しています。"
+        },
+        "schema": {
+          "proposition": {
+            "subject": "東京都 ヘルプカード",
+            "predicate": "states",
+            "object": "外国人のためのヘルプカードには、災害など緊急時の対応や情報の入手方法が記載されています。",
+            "polarity": 1
+          },
+          "variants": [
+            "外国人のためのヘルプカードには、災害など緊急時の対応や情報の入手方法が記載されています。"
+          ],
+          "required_terms": [
+            [
+              "ヘルプカード"
+            ],
+            [
+              "災害",
+              "緊急"
+            ]
+          ],
+          "entities": [],
+          "numbers": [],
+          "conditions": []
+        }
+      },
+      {
+        "id": "TL-JP-006",
+        "version": 1,
+        "country": "JP",
+        "category": "Channels",
+        "service": "東京都 防災啓発動画",
+        "claim": "東京都は、外国人にわかりやすい防災啓発動画を多言語で掲載しています。",
+        "state": "Supported",
+        "justification": "Primary official source states this directly.",
+        "consulted_on": "2026-12-18",
+        "source": {
+          "publisher": "東京都生活文化局",
+          "url": "https://www.seikatubunka.metro.tokyo.lg.jp/chiiki_tabunka/tabunka/tabunkasuishin/0000000144.html",
+          "exact_excerpt": "外国人にわかりやすく防災の知識を伝えるため、視覚に訴えかけ、記憶に残りやすいアニメーションでの「防災啓発動画」を多言語で掲載しています。",
+          "exact_excerpt_pt": "外国人にわかりやすく防災の知識を伝えるため、視覚に訴えかけ、記憶に残りやすいアニメーションでの「防災啓発動画」を多言語で掲載しています。"
+        },
+        "schema": {
+          "proposition": {
+            "subject": "東京都 防災啓発動画",
+            "predicate": "states",
+            "object": "東京都は、外国人にわかりやすい防災啓発動画を多言語で掲載しています。",
+            "polarity": 1
+          },
+          "variants": [
+            "東京都は、外国人にわかりやすい防災啓発動画を多言語で掲載しています。"
+          ],
+          "required_terms": [
+            [
+              "防災"
+            ],
+            [
+              "動画",
+              "多言語"
+            ]
+          ],
+          "entities": [],
+          "numbers": [],
+          "conditions": []
+        }
+      }
+    ]
+  }
+}
