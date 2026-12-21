@@ -4,9 +4,9 @@
 
 <p align="center"><strong>Pega una afirmación. Lee la fuente oficial junto a ella.</strong><br><strong>El veredicto sale de un analizador determinístico. Ningún modelo lo decide.</strong></p>
 
-<p align="center">[![License: MIT](https://img.shields.io/github/license/camillodantas/trustlens)](LICENSE) [![Stars](https://img.shields.io/github/stars/camillodantas/trustlens)](https://github.com/camillodantas/trustlens/stargazers) [![Last commit](https://img.shields.io/github/last-commit/camillodantas/trustlens)](https://github.com/camillodantas/trustlens/commits)</p>
+<p align="center"><a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/camillodantas/trustlens"></a> <a href="https://github.com/camillodantas/trustlens/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/camillodantas/trustlens"></a> <a href="https://github.com/camillodantas/trustlens/commits"><img alt="Last commit" src="https://img.shields.io/github/last-commit/camillodantas/trustlens"></a></p>
 
-<p align="center">[English](README.md) · [Português](README.pt.md) · <strong>Español</strong></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <strong>Español</strong></p>
 
 En vivo: https://trustlens.camillodantas.com en inglés, japonés y portugués.
 
