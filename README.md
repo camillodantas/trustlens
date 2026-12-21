@@ -1,72 +1,77 @@
-# TrustLens — Authenticity Checker Against Official Sources
+<p align="center"><img src="assets/banner.svg" alt="TrustLens" width="100%"></p>
 
-**Live:** https://trustlens.camillodantas.com · [日本語](https://trustlens.camillodantas.com/ja/) · [Português](https://trustlens.camillodantas.com/pt/)
+<h1 align="center">TrustLens</h1>
 
-TrustLens checks news and public-information claims against **official sources**.
-Paste a claim; the deterministic analyzer compares it with a curated registry of
-real official-source records and returns one of four states — **Supported**,
-**Contradicted / official sources disagree**, **Inconclusive** (abstention, never
-a guess), or **Out of scope** — always with the exact official excerpt, source
-link, consultation date, record ID and version.
+<p align="center"><strong>Paste a claim. Read the official source beside it.</strong><br><strong>The verdict comes from a deterministic analyzer. No model decides it.</strong></p>
 
-## Why it exists
+<p align="center">[![License: MIT](https://img.shields.io/github/license/camillodantas/trustlens)](LICENSE) [![Stars](https://img.shields.io/github/stars/camillodantas/trustlens)](https://github.com/camillodantas/trustlens/stargazers) [![Last commit](https://img.shields.io/github/last-commit/camillodantas/trustlens)](https://github.com/camillodantas/trustlens/commits)</p>
 
-Disinformation spreads faster than official guidance. Young people share in
-seconds, older people may trust fluent AI answers, and foreign residents may
-miss official guidance in their language. In disasters this becomes
-life-safety infrastructure: Japan's MIC, citing NICT, reports that after the
-2024 Noto earthquake, 104 of 1,091 rescue-request posts in the first 24 hours
-were estimated disinformation and 254 were contradicted.
+<p align="center"><strong>English</strong> · [Português](README.pt.md) · [Español](README.es.md)</p>
 
-TrustLens shows **provenance and evidence — never a promise of absolute truth**.
-E-E-A-T is not truth; absence of evidence is not falsity.
+Live: https://trustlens.camillodantas.com in English, Japanese and Portuguese.
 
-## What's inside
+## What it does
 
-- **Trilingual PWA** (English standard, Japanese, Portuguese), installable,
-  offline-honest (cached verdicts are never presented as current).
-- **25 real official-source records**: Brazil 13 (São Paulo / SP156),
-  United States 6 (.gov), Japan 6 (Tokyo / Shinjuku). The official base follows
-  the chosen language automatically: PT → Brazil, EN → United States,
-  JA → Japan. Public JSON: `/records.json`; one public page per record.
-- **Deterministic analyzer** (`analyzer.js`): normalization (accents, NFKC,
-  CJK bigrams), numbers/dates, negation/polarity, conditions. Incompatible
-  evidence blocks or abstains — the verdict never comes from an LLM.
-- **Assistive AI (Groq)**, server-side only: extracts the main claim from long
-  text, translates key terms and explains evidence in simple words. It never
-  judges truth and never changes the verdict. Without a key, a labeled local
-  fallback runs instead.
-- **Motion-graphics intro video** in EN/PT/JA on the About screen
-  (subtitles in `site/video/*.vtt`; MP4s served from the live site).
+| State | Meaning |
+|---|---|
+| Supported | An official record backs the claim |
+| Contradicted | Official sources disagree with the claim |
+| Inconclusive | The base cannot settle it. The tool abstains |
+| Out of scope | No record covers the claim |
 
-## Run / test
+## Compared with a plain score page
 
-```bash
-python3 build.py                 # regenerate site pages and records
-python3 -m http.server -d site   # serve locally
-node test-analyzer.js            # deterministic analyzer cases (BR/US/JP)
-node test-ai-assist.js
-node test-judge-fixes.js
-node test-risk-fixes.js
+| | Plain score page | This repository |
+|---|---|---|
+| Number | One blended grade | Separate scores with evidence per test |
+| Unknown | Counted as failure | Labeled unknown, never as failure |
+
+## How it works
+
+```mermaid
+flowchart LR
+  A[Claim] --> B[Deterministic analyzer]
+  B --> C[Official registry]
+  C --> D[State with excerpt]
+  D --> E[Source link and date]
 ```
 
-Optional assistive AI: set `GROQ_API_KEY` as a **server-side secret** in your
-host (Cloudflare Pages secret / `.env`, see `.env.example`). Never ship a key
-in client code.
+## Try it
 
-## Honest limits
+```bash
+python3 build.py
+python3 -m http.server -d site
+node test-analyzer.js
+```
+The registry holds 25 official-source records: 13 from Brazil, 6 from the United States and 6 from Japan, as stated in the current README.
 
-Pilot with a curated, limited base — not a general web search and not a
-fact-check of arbitrary news. Monitoring/re-checking is manual today.
-Pre-revenue; pricing hypotheses are labeled as such wherever they appear.
+## Use it now
+
+Open https://trustlens.camillodantas.com and paste one claim. The page shows the state and the official excerpt behind it.
+
+Offline, from the repository root:
+
+```bash
+node examples/check-claim.js "O prazo máximo do Leve Leite é 75 dias"
+```
+
+Real output from a local run on 2026-12-21:
+
+```text
+State: Supported
+Reason: Claim is compatible with the verified proposition (subject/predicate/object, required terms, numbers, polarity).
+```
+
+The registry is small and curated. A claim outside it returns an abstention, never a guess.
+
+## Limits
+
+Pilot with a limited curated base. It is not a general web search. Absence of evidence is not falsity.
 
 ## Author
 
-[Camillo Dantas](https://camillodantas.com) — SEO-for-AI specialist, CEO of
-Success Makers, creator of Citation Share™ and LLM Seeding™, author of
-*SEO para Inteligências Artificiais*.
-[LinkedIn](https://www.linkedin.com/in/camillodantas)
+[Camillo Dantas](https://camillodantas.com) works on SEO for AI systems. He leads Success Makers. He created Citation Share and LLM Seeding. He wrote *SEO para Inteligências Artificiais*.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
