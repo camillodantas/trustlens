@@ -1,5 +1,5 @@
-const A=require(process.env.HOME+'/workspace/trustlens-pilot/analyzer.js');
-const J=require(process.env.HOME+'/workspace/trustlens-pilot/site/records.json');const recs=J.records;
+const A=require('./site/analyzer.js');
+const J=require('./site/records.json');const recs=J.records;
 const cases=[
  ['0800-011-0156 funciona de celular fora de São Paulo?','Conflicting'],
  ['O prazo do Leve Leite não é 75 dias','Conflicting'],
