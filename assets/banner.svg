@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="TrustLens">
+<rect width="1280" height="320" fill="#0c1011"/>
+<rect x="0" y="0" width="10" height="320" fill="#00cfff"/>
+<circle cx="1120" cy="70" r="120" fill="none" stroke="#00cfff" stroke-opacity=".25" stroke-width="2"/>
+<circle cx="1120" cy="70" r="70" fill="none" stroke="#00cfff" stroke-opacity=".4" stroke-width="2"/>
+<text x="72" y="138" font-family="Poppins,Arial,sans-serif" font-size="58" font-weight="700" fill="#f5f7f8">TrustLens<tspan fill="#00cfff">.</tspan></text>
+<text x="74" y="190" font-family="Arial,sans-serif" font-size="24" fill="#c7d0d3">Claims checked against official sources</text>
+<text x="74" y="248" font-family="monospace" font-size="15" letter-spacing="3" fill="#00cfff">GITHUB · OPEN SOURCE</text>
+</svg>
