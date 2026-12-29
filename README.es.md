@@ -1,21 +1,34 @@
+# TrustLens — antes de compartir, compruébalo en la fuente oficial
+
+Piloto gratuito, sin registro: https://trustlens.camillodantas.com
+
+TrustLens confronta una información (mensaje reenviado, teléfono, plazo, regla de un beneficio) con el organismo oficial responsable y muestra el extracto exacto, el enlace y la fecha de consulta junto al veredicto — o un honesto "evidencia insuficiente". Sin evidencia no significa falso, y TrustLens nunca promete verdad absoluta.
+
+- 31 registros en 4 bases oficiales: Brasil, Estados Unidos, Japón y España
+- Interfaz en portugués, inglés, español y japonés
+- Motor de veredicto determinístico; la IA solo ayuda, no decide
+- Piloto inicial de Success Makers, pre-ingresos — lo que necesitamos son verificaciones reales y tu retorno donde falle
+
+---
+
 <p align="center"><img src="assets/banner.svg" alt="TrustLens" width="100%"></p>
 
 <h1 align="center">TrustLens</h1>
 
 <p align="center"><strong>Pega una afirmación. Lee la fuente oficial junto a ella.</strong><br><strong>El veredicto sale de un analizador determinístico. Ningún modelo lo decide.</strong></p>
 
-<p align="center"><a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/camillodantas/trustlens"></a> <a href="https://github.com/camillodantas/trustlens/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/camillodantas/trustlens"></a> <a href="https://github.com/camillodantas/trustlens/commits"><img alt="Last commit" src="https://img.shields.io/github/last-commit/camillodantas/trustlens"></a></p>
+<p align="center"><a href="https://github.com/camillodantas/trustlens/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/camillodantas/trustlens"></a> <a href="https://github.com/camillodantas/trustlens/commits"><img alt="Last commit" src="https://img.shields.io/github/last-commit/camillodantas/trustlens"></a></p>
 
 <p align="center"><a href="README.md">English</a> · <a href="README.pt.md">Português</a> · <strong>Español</strong></p>
 
-En vivo: https://trustlens.camillodantas.com en inglés, japonés y portugués.
+En vivo: https://trustlens.camillodantas.com en portugués, inglés, español y japonés.
 
 ## Qué hace
 
 | Estado | Significado |
 |---|---|
 | Supported | Un registro oficial respalda la afirmación |
-| Contradicted | Las fuentes oficiales contradicen la afirmación |
+| Conflicting | El registro oficial contradice la afirmación, o las fuentes oficiales no coinciden entre sí |
 | Inconclusive | La base no lo resuelve. La herramienta se abstiene |
 | Out of scope | Ningún registro cubre la afirmación |
 
@@ -43,7 +56,7 @@ python3 build.py
 python3 -m http.server -d site
 node test-analyzer.js
 ```
-El registro tiene 25 fuentes oficiales: 13 de Brasil, 6 de Estados Unidos y 6 de Japón, como consta en el README actual.
+El registro tiene 31 fuentes oficiales: 13 de Brasil, 6 de Estados Unidos, 6 de Japón y 6 de España.
 
 ## Úsalo ahora
 
@@ -74,4 +87,4 @@ Piloto con base curada y limitada. No es una búsqueda general en la web. La aus
 
 ## Licencia
 
-MIT. See [LICENSE](LICENSE).
+Licencia restrictiva. Véase [LICENSE](LICENSE).
