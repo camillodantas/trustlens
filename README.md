@@ -1,14 +1,29 @@
+# TrustLens — check it against the official source before you share it
+
+Free pilot, no sign-up: https://trustlens.camillodantas.com
+
+TrustLens confronts a claim (a forwarded message, a phone number, a deadline, a benefit rule) with the official source responsible for it and shows the exact excerpt, link and consultation date next to the verdict — or an honest "insufficient evidence". No evidence does not mean false, and TrustLens never promises absolute truth.
+
+- 31 records across 4 official bases: Brazil, United States, Japan and Spain
+- Interface in Portuguese, English, Spanish and Japanese
+- Deterministic verdict engine; AI only assists, it does not decide
+- Early pilot by Success Makers, pre-revenue — feedback from real checks is exactly what we need
+
+Try one real check (no typing needed, sample verdicts are one tap away) and tell us where it failed you.
+
+---
+
 <p align="center"><img src="assets/banner.svg" alt="TrustLens" width="100%"></p>
 
 <h1 align="center">TrustLens</h1>
 
 <p align="center"><strong>Paste a claim. Read the official source beside it.</strong><br><strong>The verdict comes from a deterministic analyzer. No model decides it.</strong></p>
 
-<p align="center"><a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/camillodantas/trustlens"></a> <a href="https://github.com/camillodantas/trustlens/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/camillodantas/trustlens"></a> <a href="https://github.com/camillodantas/trustlens/commits"><img alt="Last commit" src="https://img.shields.io/github/last-commit/camillodantas/trustlens"></a></p>
+<p align="center"><a href="https://github.com/camillodantas/trustlens/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/camillodantas/trustlens"></a> <a href="https://github.com/camillodantas/trustlens/commits"><img alt="Last commit" src="https://img.shields.io/github/last-commit/camillodantas/trustlens"></a></p>
 
 <p align="center"><strong>English</strong> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a></p>
 
-Live: https://trustlens.camillodantas.com in English, Japanese and Portuguese.
+Live: https://trustlens.camillodantas.com in Portuguese, English, Spanish and Japanese.
 
 ## What it does
 
@@ -43,7 +58,7 @@ python3 build.py
 python3 -m http.server -d site
 node test-analyzer.js
 ```
-The registry holds 25 official-source records: 13 from Brazil, 6 from the United States and 6 from Japan, as stated in the current README.
+The registry holds 31 official-source records: 13 from Brazil, 6 from the United States, 6 from Japan and 6 from Spain.
 
 ## Use it now
 
@@ -74,4 +89,4 @@ Pilot with a limited curated base. It is not a general web search. Absence of ev
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Restrictive license. See [LICENSE](LICENSE).
