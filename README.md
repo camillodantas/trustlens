@@ -30,7 +30,7 @@ Live: https://trustlens.camillodantas.com in Portuguese, English, Spanish and Ja
 | State | Meaning |
 |---|---|
 | Supported | An official record backs the claim |
-| Contradicted | Official sources disagree with the claim |
+| Conflicting | The official record contradicts the claim, or official sources disagree with each other |
 | Inconclusive | The base cannot settle it. The tool abstains |
 | Out of scope | No record covers the claim |
 
