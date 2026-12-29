@@ -28,7 +28,7 @@ Ao vivo: https://trustlens.camillodantas.com em português, inglês, espanhol e 
 | Estado | Significado |
 |---|---|
 | Supported | Um registro oficial sustenta a afirmação |
-| Contradicted | Fontes oficiais discordam da afirmação |
+| Conflicting | O registro oficial contradiz a afirmação, ou as fontes oficiais discordam entre si |
 | Inconclusive | A base não resolve. A ferramenta se abstém |
 | Out of scope | Nenhum registro cobre a afirmação |
 
