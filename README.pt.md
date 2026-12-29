@@ -1,14 +1,27 @@
+# TrustLens — antes de compartilhar, confira na fonte oficial
+
+Piloto gratuito, sem cadastro: https://trustlens.camillodantas.com
+
+O TrustLens confronta uma informação (mensagem repassada, telefone, prazo, regra de benefício) com o órgão oficial responsável e mostra o trecho exato, o link e a data da consulta ao lado do veredito — ou um honesto "evidência insuficiente". Sem evidência não significa falso, e o TrustLens nunca promete verdade absoluta.
+
+- 31 registros em 4 bases oficiais: Brasil, Estados Unidos, Japão e Espanha
+- Interface em português, inglês, espanhol e japonês
+- Motor de veredito determinístico; a IA só ajuda, não decide
+- Piloto inicial da Success Makers, pré-receita — o que precisamos é de verificações reais e do seu retorno onde falhar
+
+---
+
 <p align="center"><img src="assets/banner.svg" alt="TrustLens" width="100%"></p>
 
 <h1 align="center">TrustLens</h1>
 
 <p align="center"><strong>Cole uma afirmação. Leia a fonte oficial ao lado dela.</strong><br><strong>O veredito vem de um analisador determinístico. Nenhum modelo decide.</strong></p>
 
-<p align="center"><a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/camillodantas/trustlens"></a> <a href="https://github.com/camillodantas/trustlens/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/camillodantas/trustlens"></a> <a href="https://github.com/camillodantas/trustlens/commits"><img alt="Last commit" src="https://img.shields.io/github/last-commit/camillodantas/trustlens"></a></p>
+<p align="center"><a href="https://github.com/camillodantas/trustlens/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/camillodantas/trustlens"></a> <a href="https://github.com/camillodantas/trustlens/commits"><img alt="Last commit" src="https://img.shields.io/github/last-commit/camillodantas/trustlens"></a></p>
 
 <p align="center"><a href="README.md">English</a> · <strong>Português</strong> · <a href="README.es.md">Español</a></p>
 
-Ao vivo: https://trustlens.camillodantas.com em inglês, japonês e português.
+Ao vivo: https://trustlens.camillodantas.com em português, inglês, espanhol e japonês.
 
 ## O que faz
 
@@ -43,7 +56,7 @@ python3 build.py
 python3 -m http.server -d site
 node test-analyzer.js
 ```
-O registro tem 25 fontes oficiais: 13 do Brasil, 6 dos Estados Unidos e 6 do Japão, como consta no README atual.
+O registro tem 31 fontes oficiais: 13 do Brasil, 6 dos Estados Unidos, 6 do Japão e 6 da Espanha.
 
 ## Use agora
 
@@ -74,4 +87,4 @@ Piloto com base curada e limitada. Não é busca geral na web. Ausência de evid
 
 ## Licença
 
-MIT. See [LICENSE](LICENSE).
+Licença restritiva. Veja [LICENSE](LICENSE).
